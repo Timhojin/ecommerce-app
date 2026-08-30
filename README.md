@@ -50,27 +50,3 @@ change it there if you run the backend on a different port or host.
 | GET    | `/api/products/:id`                | Fetch one product                     |
 | PUT    | `/api/products/:id`                | Update a product (partial body OK)    |
 
-Product shape:
-
-```json
-{
-  "id": "P-1001",
-  "name": "Aviator Field Jacket",
-  "category": "Outerwear",
-  "description": "…",
-  "price": 189.0,
-  "stock": 24,
-  "image": "https://…"
-}
-```
-
-## Notes / next steps
-
-- The backend keeps data in memory (seeded from `backend/data/products.json`
-  on boot) — it's a demo store, not a database. Swap in Postgres/Mongo/etc.
-  behind the same three routes when you're ready to persist real data.
-- There's no auth on the update endpoint yet; add it before deploying
-  anywhere public.
-- To add "create" and "delete", extend `backend/server.js` with
-  `POST /api/products` and `DELETE /api/products/:id`, and add the
-  corresponding UI actions.
