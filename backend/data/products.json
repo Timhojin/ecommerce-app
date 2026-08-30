@@ -1,0 +1,74 @@
+[
+  {
+    "id": "P-1001",
+    "name": "Aviator Field Jacket",
+    "category": "Outerwear",
+    "description": "Waxed-cotton field jacket with a wool-blend liner, built for shoulder-season weather. Four snap-flap pockets and a corduroy collar.",
+    "price": 189.0,
+    "stock": 24,
+    "image": "https://picsum.photos/seed/P-1001/600/600"
+  },
+  {
+    "id": "P-1002",
+    "name": "Ceramic Pour-Over Set",
+    "category": "Home & Kitchen",
+    "description": "Hand-glazed stoneware dripper and carafe, sized for two cups. Dishwasher safe, includes 40 starter filters.",
+    "price": 58.0,
+    "stock": 63,
+    "image": "https://picsum.photos/seed/P-1002/600/600"
+  },
+  {
+    "id": "P-1003",
+    "name": "Trail Runner Backpack 22L",
+    "category": "Outdoor",
+    "description": "Ventilated mesh back panel, hydration-bladder compatible, roll-top closure. Weighs under 700g.",
+    "price": 96.5,
+    "stock": 41,
+    "image": "https://picsum.photos/seed/P-1003/600/600"
+  },
+  {
+    "id": "P-1004",
+    "name": "Walnut Desk Organizer",
+    "category": "Office",
+    "description": "Solid walnut tray with felt-lined compartments for pens, cards, and a phone stand slot.",
+    "price": 42.0,
+    "stock": 15,
+    "image": "https://picsum.photos/seed/P-1004/600/600"
+  },
+  {
+    "id": "P-1005",
+    "name": "Merino Crew Socks (3-Pack)",
+    "category": "Apparel",
+    "description": "18.5-micron merino wool blend, cushioned heel and toe, reinforced arch support.",
+    "price": 27.0,
+    "stock": 120,
+    "image": "https://picsum.photos/seed/P-1005/600/600"
+  },
+  {
+    "id": "P-1006",
+    "name": "Cast Iron Skillet 10\"",
+    "category": "Home & Kitchen",
+    "description": "Pre-seasoned cast iron, oven safe to 500°F, dual pour spouts for straining.",
+    "price": 39.99,
+    "stock": 78,
+    "image": "https://picsum.photos/seed/P-1006/600/600"
+  },
+  {
+    "id": "P-1007",
+    "name": "Analog Multi-Tool",
+    "category": "Outdoor",
+    "description": "12-function stainless steel multi-tool with a leather sheath and locking pliers.",
+    "price": 64.0,
+    "stock": 33,
+    "image": "https://picsum.photos/seed/P-1007/600/600"
+  },
+  {
+    "id": "P-1008",
+    "name": "Linen Throw Blanket",
+    "category": "Home & Kitchen",
+    "description": "Stonewashed European linen, 130x180cm, machine washable, fringed edges.",
+    "price": 74.0,
+    "stock": 8,
+    "image": "https://picsum.photos/seed/P-1008/600/600"
+  }
+]
